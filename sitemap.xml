@@ -3,26 +3,38 @@
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/siteindex.xsd">
   <url>
     <lochttps://daryuha.github.io/haha/</loc>
+      <lastmod>2026-12-01</lastmod>
+      <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
    <url>
     <loc>https://daryuha.github.io/haha/catalog.html</loc>
     <priority>1.0</priority>
+     <lastmod>2026-12-01</lastmod>
+      <changefreq>daily</changefreq>
   </url>
    <url>
     <loc>https://daryuha.github.io/haha/o_nas.html</loc>
     <priority>1.0</priority>
+     <lastmod>2026-12-01</lastmod>
+      <changefreq>daily</changefreq>
   </url>
    <url>
     <loc>https://daryuha.github.io/haha/contacts.html</loc>
     <priority>1.0</priority>
+     <lastmod>2026-12-01</lastmod>
+      <changefreq>daily</changefreq>
   </url>
    <url>
     <loc>https://daryuha.github.io/haha/vhod.html</loc>
     <priority>1.0</priority>
+     <lastmod>2026-12-01</lastmod>
+      <changefreq>daily</changefreq>
   </url>
    <url>
     <loc>https://daryuha.github.io/haha/reg.html</loc>
     <priority>1.0</priority>
+     <lastmod>2026-12-01</lastmod>
+      <changefreq>daily</changefreq>
   </url>
 </urlset>
