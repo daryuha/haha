@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ОШИБКА 404 // СИСТЕМА НЕ НАЙДЕНА</title>
+    <style>
+        /* Сброс и базовые настройки */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #050505;
+            color: #d4d4d4;
+            font-family: 'Courier New', Courier, monospace;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+            position: relative;
+            /* Легкий шум на фоне */
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)' opacity='0.05'/%3E%3C/svg%3E");
+        }
+
+        /* Красная пульсирующая виньетка по краям */
+        .vignette {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            pointer-events: none;
+            box-shadow: inset 0 0 150px rgba(150, 0, 0, 0.6);
+            animation: pulse-vignette 4s infinite alternate;
+            z-index: 1;
+        }
+
+        @keyframes pulse-vignette {
+            0% { box-shadow: inset 0 0 100px rgba(100, 0, 0, 0.4); }
+            100% { box-shadow: inset 0 0 200px rgba(200, 0, 0, 0.8); }
+        }
+
+        /* Контейнер с контентом */
+        .container {
+            position: relative;
+            z-index: 10;
+            text-align: center;
+            padding: 20px;
+            max-width: 800px;
+        }
+
+        /* Заголовок 404 */
+        .error-code {
+            font-size: 120px;
+            font-weight: 900;
+            color: #ff0000;
+            letter-spacing: 10px;
+            text-transform: uppercase;
+            position: relative;
+            text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000, 0 0 40px #8b0000;
+            animation: glitch 3s infinite linear alternate-reverse;
+            margin-bottom: 10px;
+        }
+
+        /* Глитч-эффект */
+        @keyframes glitch {
+            0% { transform: translate(0); text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000; }
+            2% { transform: translate(-3px, 2px); text-shadow: 3px 0 #00ffff, -3px 0 #ff0000; }
+            4% { transform: translate(3px, -2px); text-shadow: -3px 0 #00ffff, 3px 0 #ff0000; }
+            6% { transform: translate(0); text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000; }
+            10% { transform: translate(0); }
+            80% { transform: translate(0); }
+            82% { transform: translate(2px, -1px); text-shadow: -2px 0 #00ffff, 2px 0 #ff0000; }
+            84% { transform: translate(-2px, 1px); text-shadow: 2px 0 #00ffff, -2px 0 #ff0000; }
+            86% { transform: translate(0); text-shadow: 0 0 10px #ff0000, 0 0 20px #ff0000; }
+            100% { transform: translate(0); }
+        }
+
+        /* Текст ошибки */
+        .error-message {
+            font-size: 24px;
+            color: #ff3333;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 30px;
+            text-shadow: 0 0 5px #ff0000;
+            animation: flicker 2s infinite alternate;
+        }
+
+        /* Мигание */
+        @keyframes flicker {
+            0%, 19%, 21%, 23%, 25%, 54%, 56%, 100% { opacity: 1; }
+            20%, 22%, 24%, 55% { opacity: 0.5; }
+        }
+
+        /* Терминальный текст */
+        .terminal-text {
+            font-size: 16px;
+            color: #888;
+            text-align: left;
+            border-left: 2px solid #ff0000;
+            padding-left: 15px;
+            margin: 0 auto 40px auto;
+            max-width: 600px;
+            line-height: 1.6;
+        }
+
+        .terminal-text span {
+            color: #ff0000;
+        }
+
+        /* Курсор */
+        .cursor {
+            display: inline-block;
+            width: 10px;
+            height: 18px;
+            background-color: #ff0000;
+            animation: blink-cursor 0.8s infinite;
+            vertical-align: middle;
+            margin-left: 5px;
+        }
+
+        @keyframes blink-cursor {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0; }
+        }
+
+        /* Кнопка возврата */
+        .btn-return {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: transparent;
+            color: #ff0000;
+            border: 2px solid #ff0000;
+            text-decoration: none;
+            font-family: 'Courier New', Courier, monospace;
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .btn-return:hover {
+            background-color: #ff0000;
+            color: #050505;
+            box-shadow: 0 0 20px #ff0000;
+            transform: scale(1.05);
+        }
+
+        /* Скан-линии (эффект старого монитора) */
+        .scanlines {
+            position: absolute;
+            top: 0; left: 0; width: 100%; height: 100%;
+            background: linear-gradient(
+                to bottom,
+                rgba(255,255,255,0),
+                rgba(255,255,255,0) 50%,
+                rgba(0,0,0,0.2) 50%,
+                rgba(0,0,0,0.2)
+            );
+            background-size: 100% 4px;
+            pointer-events: none;
+            z-index: 5;
+            opacity: 0.4;
+        }
+
+        /* Адаптив */
+        @media (max-width: 768px) {
+            .error-code { font-size: 70px; letter-spacing: 5px; }
+            .error-message { font-size: 18px; }
+            .terminal-text { font-size: 14px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Эффекты экрана -->
+    <div class="scanlines"></div>
+    <div class="vignette"></div>
+
+    <!-- Основной контент -->
+    <div class="container">
+        <!-- Заголовок 404 -->
+        <div class="error-code">404</div>
+        
+        <!-- Сообщение об ошибке -->
+        <div class="error-message">СТРАНИЦА НЕ НАЙДЕНА</div>
+
+        <!-- Терминальный текст -->
+        <div class="terminal-text">
+            > Инициализация поиска...<br>
+            > Сканирование секторов памяти...<br>
+            > <span>ОШИБКА:</span> Запрошенный ресурс не существует.<br>
+            > <span>ВНИМАНИЕ:</span> Обнаружено аномальное поведение.<br>
+            > Система изолирована. <span class="cursor"></span>
+        </div>
+
+        <!-- Кнопка -->
+        <a href="/" class="btn-return">Вернуться на главную</a>
+    </div>
+
+</body>
+</html>
