@@ -1,2 +1,227 @@
-<title>контакты Хатулька</title>
-<h1>Контакты</h1>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="yandex-verification" content="7206c40d252d3886" />
+    <meta name="google-site-verification" content="AoVKJeUJ1-lPEo10RZ41pQ99-fC7rxkIkQzM7nvpSzY" />
+    <title>Контакты — ХАТУЛЬКА</title>
+
+    <!-- ===== OPEN GRAPH (по желанию, для соцсетей) ===== -->
+    <meta property="og:title" content="Контакты — ХАТУЛЬКА">
+    <meta property="og:description" content="Контакты агентства элитной недвижимости «ХАТУЛЬКА»: телефон, email, адрес, режим работы.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://khatulka.ru/contacts.html">
+    <meta property="og:image" content="https://khatulka.ru/hh/hoto.webp">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="ХАТУЛЬКА">
+
+    <!-- ===== SCHEMA.ORG JSON-LD: Organization + LocalBusiness ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Organization",
+          "@id": "https://khatulka.ru/#organization",
+          "name": "Агентство элитной недвижимости «ХАТУЛЬКА»",
+          "url": "https://khatulka.ru/",
+          "logo": "https://khatulka.ru/hh/hoto.webp",
+          "description": "Агентство элитной недвижимости премиум-сегмента. Квартиры в Ленинском, Московском и Центральном районах.",
+          "telephone": "+7 (XXX) XXX-XX-XX",
+          "email": "info@khatulka.ru",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Примерная, д. 1",
+            "addressLocality": "Курск",
+            "addressCountry": "RU"
+          },
+          "contactPoint": {
+            "@type": "ContactPoint",
+            "telephone": "+7 (XXX) XXX-XX-XX",
+            "contactType": "customer service",
+            "availableLanguage": "Russian"
+          }
+        },
+        {
+          "@type": "RealEstateAgent",
+          "@id": "https://khatulka.ru/#localbusiness",
+          "name": "Агентство элитной недвижимости «ХАТУЛЬКА»",
+          "image": "https://khatulka.ru/hh/hoto.webp",
+          "url": "https://khatulka.ru/",
+          "telephone": "+7 (XXX) XXX-XX-XX",
+          "email": "info@khatulka.ru",
+          "priceRange": "от 200 000 руб.",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "ул. Примерная, д. 1",
+            "addressLocality": "Курск",
+            "addressCountry": "RU"
+          },
+          "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": "51.7304",
+            "longitude": "36.1926"
+          },
+          "openingHoursSpecification": {
+            "@type": "OpeningHoursSpecification",
+            "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday","Sunday"],
+            "opens": "09:00",
+            "closes": "20:00"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="cursk.css">
+
+<style>
+  .khatulka-contacts-section {
+    background-color: #f4f4f4;
+    color: #222;
+    font-family: 'Arial', sans-serif;
+    padding: 50px 20px 30px;
+    margin-top: 40px;
+    line-height: 1.6;
+  }
+  .khatulka-contacts-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  .khatulka-contacts-section h2 {
+    font-size: 28px;
+    color: #b71c1c;
+    text-align: center;
+    margin-bottom: 25px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+  }
+  .khatulka-contacts-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 30px;
+  }
+  .khatulka-contacts-card {
+    flex: 1 1 280px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.06);
+  }
+  .khatulka-contacts-card h4 {
+    font-size: 17px;
+    color: #b71c1c;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+  }
+  .khatulka-contacts-card p {
+    font-size: 15px;
+    margin-bottom: 8px;
+  }
+  .khatulka-contacts-card a {
+    color: #111;
+    text-decoration: none;
+  }
+  .khatulka-contacts-card a:hover {
+    color: #b71c1c;
+  }
+  @media (max-width: 768px) {
+    .khatulka-contacts-section h2 { font-size: 22px; }
+    .khatulka-contacts-grid { flex-direction: column; }
+  }
+</style>
+</head>
+<body>
+
+    <!-- ===== Шапка (как на главной) ===== -->
+    <div class="container">
+        <h1 style="font-size: 45px; margin: 0;">ХАТУЛ<span style="color: beige;">Ь</span>КА</h1>
+        <div class="box"><a href="cursk.html">Главная</a></div>
+        <div class="box"><a href="catalog.html">Каталог</a></div>
+        <div class="box"><a href="o_nas.html">О нас</a></div>
+        <div class="box"><a href="contacts.html">Контакты</a></div>
+        <div class="box"><a href="vhod.html">Вход</a></div>
+    </div><!--шапка-->
+
+    <!-- ===== Блок контактов с микроразметкой LocalBusiness ===== -->
+    <section class="khatulka-contacts-section">
+      <div class="khatulka-contacts-container">
+
+        <!-- Микроформат LocalBusiness через микроатрибуты Schema.org -->
+        <div itemscope itemtype="https://schema.org/LocalBusiness">
+          <h2 itemprop="name">Контакты агентства «ХАТУЛЬКА»</h2>
+
+          <p itemprop="description" style="text-align:center; max-width:800px; margin:0 auto 10px;">
+            Свяжитесь с нами удобным способом — мы оперативно ответим и подберём оптимальные условия покупки квартиры премиум-класса.
+          </p>
+
+          <div class="khatulka-contacts-grid">
+
+            <div class="khatulka-contacts-card">
+              <h4>Телефон</h4>
+              <p>
+                <a href="tel:+7XXXXXXXXXX" itemprop="telephone">+7 (XXX) XXX-XX-XX</a>
+              </p>
+            </div>
+
+            <div class="khatulka-contacts-card">
+              <h4>Email</h4>
+              <p>
+                <a href="mailto:info@khatulka.ru" itemprop="email">info@khatulka.ru</a>
+              </p>
+            </div>
+
+            <div class="khatulka-contacts-card"
+                 itemprop="address" itemscope itemtype="https://schema.org/PostalAddress">
+              <h4>Адрес</h4>
+              <p>
+                <span itemprop="addressCountry">Россия</span>,
+                <span itemprop="addressLocality">Курск</span>,
+                <span itemprop="streetAddress">ул. Примерная, д. 1</span>
+              </p>
+            </div>
+
+            <div class="khatulka-contacts-card"
+                 itemprop="openingHoursSpecification" itemscope itemtype="https://schema.org/OpeningHoursSpecification">
+              <h4>Режим работы</h4>
+              <p>
+                <span itemprop="dayOfWeek">Пн–Вс</span>:
+                <meta itemprop="opens" content="09:00">09:00 —
+                <meta itemprop="closes" content="20:00">20:00
+              </p>
+            </div>
+
+            <div class="khatulka-contacts-card">
+              <h4>Сайт</h4>
+              <p>
+                <a href="https://khatulka.ru/" itemprop="url">khatulka.ru</a>
+              </p>
+            </div>
+
+            <div class="khatulka-contacts-card">
+              <h4>Цены</h4>
+              <p itemprop="priceRange">от 200 000 руб.</p>
+            </div>
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ===== Форма обратной связи (как на главной) ===== -->
+    <div style="padding: 30px 20px;">
+        <form action="insert.php" method="post">
+            <input class="faa" type="text" name="name" placeholder="Ваше имя">
+            <input class="faa" type="email" name="tel" placeholder="Ваш номер">
+            <button class="foo" type="submit">Отправить</button>
+          </form>
+    </div><!--форма-->
+
+</body>
+</html>
