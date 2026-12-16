@@ -1,2 +1,130 @@
-<title>каталог Хатулька</title>
-<h1>Каталог</h1>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="yandex-verification" content="7206c40d252d3886" />
+    <meta name="google-site-verification" content="AoVKJeUJ1-lPEo10RZ41pQ99-fC7rxkIkQzM7nvpSzY" />
+    <title>Каталог квартир — ХАТУЛЬКА</title>
+
+    <!-- ===== OPEN GRAPH (страница каталога/услуг) ===== -->
+    <meta property="og:title" content="Каталог квартир — ХАТУЛЬКА">
+    <meta property="og:description" content="1-комнатные, 2-комнатные и 3-комнатные квартиры премиум-класса в Ленинском, Московском и Центральном районах. Ипотека от 6%, рассрочка, Trade-in.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://khatulka.ru/catalog.html">
+    <meta property="og:image" content="https://khatulka.ru/hh/hoto.webp">
+    <meta property="og:locale" content="ru_RU">
+    <meta property="og:site_name" content="ХАТУЛЬКА">
+
+    <!-- ===== SCHEMA.ORG JSON-LD: каждая услуга/товар отдельно ===== -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "CollectionPage",
+          "@id": "https://khatulka.ru/catalog.html#page",
+          "url": "https://khatulka.ru/catalog.html",
+          "name": "Каталог квартир — ХАТУЛЬКА",
+          "description": "Каталог квартир премиум-класса агентства «ХАТУЛЬКА»",
+          "inLanguage": "ru-RU"
+        },
+        {
+          "@type": "Product",
+          "name": "Квартира 1-комнатная",
+          "image": "https://khatulka.ru/hh/hm1.webp",
+          "description": "1-комнатная квартира в Ленинском районе",
+          "offers": {
+            "@type": "Offer",
+            "price": "200000",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "url": "https://khatulka.ru/catalog.html"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Квартира 2-комнатная",
+          "image": "https://khatulka.ru/hh/hm2.webp",
+          "description": "2-комнатная квартира в Московском районе",
+          "offers": {
+            "@type": "Offer",
+            "price": "3100000",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "url": "https://khatulka.ru/catalog.html"
+          }
+        },
+        {
+          "@type": "Product",
+          "name": "Квартира 3-комнатная",
+          "image": "https://khatulka.ru/hh/jenih.webp",
+          "description": "3-комнатная квартира в Центральном районе",
+          "offers": {
+            "@type": "Offer",
+            "price": "4000000",
+            "priceCurrency": "RUB",
+            "availability": "https://schema.org/InStock",
+            "url": "https://khatulka.ru/catalog.html"
+          }
+        }
+      ]
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Tektur:wght@400..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" type="text/css" href="cursk.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1 style="font-size: 45px; margin: 0;">ХАТУЛ<span style="color: beige;">Ь</span>КА</h1>
+        <div class="box"><a href="cursk.html">Главная</a></div>
+        <div class="box"><a href="catalog.html">Каталог</a></div>
+        <div class="box"><a href="o_nas.html">О нас</a></div>
+        <div class="box"><a href="contacts.html">Контакты</a></div>
+        <div class="box"><a href="vhod.html">Вход</a></div>
+    </div><!--шапка-->
+
+    <h1 style="padding-top: 40px; text-align: center;">Наши услуги и квартиры</h1>
+
+    <!-- ===== Карточки из главной + микроразметка Schema.org ===== -->
+    <div class="cartochki">
+        <div class="tovar" itemscope itemtype="https://schema.org/Product">
+            <img class="photo" src="hh\hm1.webp" alt="Квартира" itemprop="image">
+            <h5 itemprop="name">Квартира 1-комнатная</h5>
+            <span itemprop="description">Ленинский район</span>
+<hr>
+            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <meta itemprop="priceCurrency" content="RUB">
+                <span itemprop="price">200000</span> руб.
+            </span>
+        </div>
+
+        <div class="tovar" itemscope itemtype="https://schema.org/Product">
+            <img class="photo" src="hh\hm2.webp" alt="Квартира" itemprop="image">
+            <h5 itemprop="name">Квартира 2-х комнатная</h5>
+            <span itemprop="description">Московский район</span>
+<hr>
+            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <meta itemprop="priceCurrency" content="RUB">
+                <span itemprop="price">3100000</span> руб.
+            </span>
+        </div>
+
+        <div class="tovar" itemscope itemtype="https://schema.org/Product">
+            <img class="photo" src="hh\jenih.webp" alt="Квартира" itemprop="image">
+            <h5 itemprop="name">Квартира 3-х комнатная</h5>
+            <span itemprop="description">Центральный район</span>
+<hr>
+            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                <meta itemprop="priceCurrency" content="RUB">
+                <span itemprop="price">4000000</span> руб.
+            </span>
+        </div>
+    </div>
+
+</body>
+</html>
