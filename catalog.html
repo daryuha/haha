@@ -95,13 +95,17 @@
 
     <h1 style="padding-top: 80px; text-align: center;">Наши услуги и квартиры</h1>
 
-    <!-- ===== Карточки из главной + микроразметка Schema.org ===== -->
-    <div class="cartochki">
-      <div class="tovar" itemscope itemtype="https://schema.org/Product">
+    <!-- ===== Карточки из главной + микроразметка Schema.org + Fancybox + Адаптив ===== -->
+<div class="cartochki">
+
+    <!-- Карточка 1 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
         <a href="hh/hm1.webp" data-fancybox="gallery" data-caption="Квартира 1-комнатная, Ленинский район">
-            <img class="photo" 
-                 src="hh/hm1.webp" 
-                 alt="Квартира 1-комнатная в Ленинском районе" 
+            <img class="photo"
+                 src="hh/hm1.webp"
+                 srcset="hh/hm1.webp 480w, hh/hm1.webp 720w, hh/hm1.webp 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 1-комнатная в Ленинском районе"
                  title="1-комнатная квартира - Ленинский район"
                  itemprop="image">
         </a>
@@ -117,9 +121,11 @@
     <!-- Карточка 2 -->
     <div class="tovar" itemscope itemtype="https://schema.org/Product">
         <a href="hh/hm2.webp" data-fancybox="gallery" data-caption="Квартира 2-комнатная, Московский район">
-            <img class="photo" 
-                 src="hh/hm2.webp" 
-                 alt="Квартира 2-комнатная в Московском районе" 
+            <img class="photo"
+                 src="hh/hm2.webp"
+                 srcset="hh/hm2.webp 480w, hh/hm2.webp 720w, hh/hm2.webp 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 2-комнатная в Московском районе"
                  title="2-комнатная квартира - Московский район"
                  itemprop="image">
         </a>
@@ -135,9 +141,11 @@
     <!-- Карточка 3 -->
     <div class="tovar" itemscope itemtype="https://schema.org/Product">
         <a href="hh/jenih.webp" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
-            <img class="photo" 
-                 src="hh/jenih.webp" 
-                 alt="Квартира 3-комнатная в Центральном районе" 
+            <img class="photo"
+                 src="hh/jenih.webp"
+                 srcset="hh/jenih.webp 480w, hh/jenih.webp 720w, hh/jenih.webp 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
                  title="3-комнатная квартира - Центральный район"
                  itemprop="image">
         </a>
@@ -150,131 +158,247 @@
         </span>
     </div>
 
-
-        <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hm3.webp" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-
-         <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hata1.webp" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-
-         <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hata2.webp" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-          <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hm3.webp" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-          <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hata3.jpg" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        
-         </div>
-          <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hoto1.jpg" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
+    <!-- Карточка 4 -->
     <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hoto2.jpg" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-    <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hoto.webp" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-          <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hatka1.jpg" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-          <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hatka2.jpg" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-         <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\hatka3.jpg" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
-         <div class="tovar" itemscope itemtype="https://schema.org/Product">
-            <img class="photo" src="hh\kosta.jpg" alt="Квартира" itemprop="image">
-            <h5 itemprop="name">Квартира 3-х комнатная</h5>
-            <span itemprop="description">Центральный район</span>
-<hr>
-            <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
-                <meta itemprop="priceCurrency" content="RUB">
-                <span itemprop="price">4000000</span> руб.
-            </span>
-        </div>
+        <a href="hh/hm3.webp" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hm3.webp"
+                 srcset="hh/hm3.webp 480w, hh/hm3.webp 720w, hh/hm3.webp 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
     </div>
+
+    <!-- Карточка 5 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hata1.webp" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hata1.webp"
+                 srcset="hh/hata1.webp 480w, hh/hata1.webp 720w, hh/hata1.webp 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 6 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hata2.webp" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hata2.webp"
+                 srcset="hh/hata2.webp 480w, hh/hata2.webp 720w, hh/hata2.webp 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 7 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hm3.webp" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hm3.webp"
+                 srcset="hh/hm3.webp 480w, hh/hm3.webp 720w, hh/hm3.webp 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 8 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hata3.jpg" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hata3.jpg"
+                 srcset="hh/hata3.jpg 480w, hh/hata3.jpg 720w, hh/hata3.jpg 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 9 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hoto1.jpg" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hoto1.jpg"
+                 srcset="hh/hoto1.jpg 480w, hh/hoto1.jpg 720w, hh/hoto1.jpg 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 10 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hoto2.jpg" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hoto2.jpg"
+                 srcset="hh/hoto2.jpg 480w, hh/hoto2.jpg 720w, hh/hoto2.jpg 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 11 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hoto.webp" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hoto.webp"
+                 srcset="hh/hoto.webp 480w, hh/hoto.webp 720w, hh/hoto.webp 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 12 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hatka1.jpg" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hatka1.jpg"
+                 srcset="hh/hatka1.jpg 480w, hh/hatka1.jpg 720w, hh/hatka1.jpg 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 13 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hatka2.jpg" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hatka2.jpg"
+                 srcset="hh/hatka2.jpg 480w, hh/hatka2.jpg 720w, hh/hatka2.jpg 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 14 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/hatka3.jpg" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/hatka3.jpg"
+                 srcset="hh/hatka3.jpg 480w, hh/hatka3.jpg 720w, hh/hatka3.jpg 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+    <!-- Карточка 15 -->
+    <div class="tovar" itemscope itemtype="https://schema.org/Product">
+        <a href="hh/kosta.jpg" data-fancybox="gallery" data-caption="Квартира 3-комнатная, Центральный район">
+            <img class="photo"
+                 src="hh/kosta.jpg"
+                 srcset="hh/kosta.jpg 480w, hh/kosta.jpg 720w, hh/kosta.jpg 1080w"
+                 sizes="(max-width: 600px) 480px, (max-width: 1000px) 720px, 1080px"
+                 alt="Квартира 3-комнатная в Центральном районе"
+                 title="3-комнатная квартира - Центральный район"
+                 itemprop="image">
+        </a>
+        <h5 itemprop="name">Квартира 3-х комнатная</h5>
+        <span itemprop="description">Центральный район</span>
+        <hr>
+        <span itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+            <meta itemprop="priceCurrency" content="RUB">
+            <span itemprop="price">400000</span> руб.
+        </span>
+    </div>
+
+</div>
 
     <script src="https://cdn.jsdelivr.net/npm/@fancyapps/ui@5.0/dist/fancybox/fancybox.umd.js"></script>
 <script>
