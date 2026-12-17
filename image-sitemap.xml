@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="https://www.yandex.ru/schemas/sitemap-image/1.1">
+    <url>
+        <loc>https://daryuha.github.io/haha/catalog.html</loc>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hm1.webp</image:loc>
+            <image:title>Квартира-студия, Ленинский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hm2.webp</image:loc>
+            <image:title>Квартира 1-комнатная, Московский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/jenih.webp</image:loc>
+            <image:title>Квартира 2-комнатная, Центральный район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hm3.webp</image:loc>
+            <image:title>Квартира 3-комнатная, Октябрьский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hata1.webp</image:loc>
+            <image:title>Квартира 4-комнатная, Советский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hata2.webp</image:loc>
+            <image:title>Квартира 5-комнатная, Железнодорожный район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hata3.jpg</image:loc>
+            <image:title>Апартаменты, Первомайский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hoto1.jpg</image:loc>
+            <image:title>Таунхаус, Заельцовский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hoto2.jpg</image:loc>
+            <image:title>Загородный дом, Калининский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hoto.webp</image:loc>
+            <image:title>Коттедж, Дзержинский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hatka1.jpg</image:loc>
+            <image:title>Дом с бассейном, Ленинский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hatka2.jpg</image:loc>
+            <image:title>Двухэтажный коттедж, Московский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/hatka3.jpg</image:loc>
+            <image:title>Дом на воде, Октябрьский район</image:title>
+        </image:image>
+        <image:image>
+            <image:loc>https://daryuha.github.io/haha/hh/kosta.jpg</image:loc>
+            <image:title>Особняк, Центральный район</image:title>
+        </image:image>
+    </url>
+</urlset>
