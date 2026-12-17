@@ -3,5 +3,6 @@
 User-agent: *
 Allow: /
 Disallow: /upload/
-Sitemap: https://daryuha.github.io/haha/
-Host: daryuha.github.io/haha
+Sitemap: https://daryuha.github.io/haha/sitemap.xml
+Sitemap: https://daryuha.github.io/haha/image-sitemap.xml
+Host: https://daryuha.github.io/haha/
