@@ -134,6 +134,59 @@
     .khatulka-contacts-section h2 { font-size: 22px; }
     .khatulka-contacts-grid { flex-direction: column; }
   }
+      .khatulka-footer {
+    background-color: #1a1a1a;
+    color: #e0e0e0;
+    padding: 30px 20px 20px;
+    margin-top: 30px;
+    font-family: 'Arial', sans-serif;
+  }
+  .khatulka-footer-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+    justify-content: space-between;
+  }
+  .khatulka-footer-col {
+    flex: 1 1 200px;
+  }
+  .khatulka-footer-col h4 {
+    color: #fff;
+    font-size: 16px;
+    margin-bottom: 12px;
+    text-transform: uppercase;
+    border-bottom: 2px solid #b71c1c;
+    display: inline-block;
+    padding-bottom: 5px;
+  }
+  .khatulka-footer-col p,
+  .khatulka-footer-col a {
+    color: #ccc;
+    font-size: 14px;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 6px;
+  }
+  .khatulka-footer-col a:hover {
+    color: #fff;
+  }
+  .khatulka-footer-bottom {
+    max-width: 1200px;
+    margin: 25px auto 0;
+    padding-top: 15px;
+    border-top: 1px solid #333;
+    text-align: center;
+    font-size: 13px;
+    color: #888;
+  }
+  @media (max-width: 768px) {
+    .khatulka-seo-section h2 { font-size: 22px; }
+    .khatulka-seo-cols { flex-direction: column; }
+    .khatulka-footer-container { flex-direction: column; }
+  }
+
 </style>
 </head>
 <body>
@@ -222,6 +275,49 @@
             <button class="foo" type="submit">Отправить</button>
           </form>
     </div><!--форма-->
-
+<footer class="khatulka-footer">
+  <div class="khatulka-footer-container">
+    <div class="khatulka-footer-col">
+      <h4>ХАТУЛЬКА</h4>
+      <p>Элитная недвижимость премиум-класса.</p>
+      <p>Работаем быстро, надежно и прозрачно.</p>
+    </div>
+    <div class="khatulka-footer-col">
+      <h4>Навигация</h4>
+      <a href="#">Главная</a>
+      <a href="#">Каталог квартир</a>
+      <a href="#">О нас</a>
+      <a href="#">Контакты</a>
+      <a href="#">Вход</a>
+    </div>
+    <div class="khatulka-footer-col">
+      <h4>Способы покупки</h4>
+      <p>Ипотека от 6%</p>
+      <p>Рассрочка</p>
+      <p>Trade-in</p>
+      <p>Покупка онлайн</p>
+    </div>
+    <div class="khatulka-footer-col">
+      <h4>Контакты</h4>
+      <p>Телефон: +7 (XXX) XXX-XX-XX</p>
+      <p>Email: info@hatulka.ru</p>
+      <p>Адрес: ул. Лихачева, д. 1</p>
+    </div>
+  </div>
+  <div class="khatulka-footer-bottom">
+    <p>&copy; 2025 Агентство элитной недвижимости «ХАТУЛЬКА». Все права защищены.</p>
+    <p>Купить квартиру в Ленинском, Московском и Центральном районе: 1-комнатные, 2-комнатные, 3-комнатные квартиры премиум-класса.</p>
+  </div>
+    <div style="color: #ffffff; min-width: 180px;">
+    <h3 style="color: #ffffff; font-size: 14px; text-transform: uppercase; margin-bottom: 15px; border-bottom: 2px solid #8b0000; padding-bottom: 5px;">
+        СПОНСОРЫ
+    </h3>
+    <ul style="list-style: none; padding: 0; margin: 0; font-size: 13px; line-height: 1.8;">
+        <li><a href="https://natashaanata.github.io/baronessade/index.html" target="_blank" style="color: #cccccc; text-decoration: none;">NEWS BOARD - неофициальный новостной канал баронессы</a></li>
+        <li><a href="https://oksanapolenkova46-hub.github.io/fladda/index.html" target="_blank" style="color: #cccccc; text-decoration: none;">NEWS BOARD - неофициальный новостной канал GONE.fludd</a></li>
+       
+    </ul>
+</div>
+</footer>
 </body>
 </html>
